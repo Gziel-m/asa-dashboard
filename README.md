@@ -1,2 +1,37 @@
-# asa-dashboard
-Esse programa faz a leitura da base de dados de um .csv do sistema de estacionamento e cria um dashboard com gráficos , resumo mês a mês de quantidade de clientes, ticket médio e faz a divisão das forma de pagamento utilizadas .
+# Dashboard ASA
+
+Dashboard financeiro desenvolvido em Python + Streamlit para análise de dados de estacionamento.
+
+---
+
+## Funcionalidades
+
+- Leitura de CSV
+- Dashboard interativo
+- Métricas financeiras
+- Ticket médio
+- Gráficos mensais
+- Filtros
+- Exportação Excel
+
+---
+
+## Tecnologias
+
+- Python
+- Streamlit
+- Pandas
+- Plotly
+- SQLite
+
+---
+
+## Estrutura do projeto
+
+```txt
+app.py
+utils/
+assets/
+data/
+docs/
+
